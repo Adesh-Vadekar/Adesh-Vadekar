@@ -62,10 +62,6 @@ Adesh().say_hi()
 
 ## 📊 GitHub Stats
 
-<div align="center">
- 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adesh-Vadekar&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adesh-Vadekar&theme=tokyonight&hide_border=true" alt="streak" />
